@@ -12,7 +12,7 @@ import org.springframework.context.annotation.Configuration;
  * @since 2025-12-19 09:30:45
  */
 @Data
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConfigurationProperties(prefix = "taotao.cloud.goods.channel")
 public class ChannelProperties {
 
